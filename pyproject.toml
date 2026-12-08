@@ -17,6 +17,7 @@ packages = ["src/bookai"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+python_classes = ["Test*", "*Test"]
 
 [tool.ruff]
 line-length = 100
